@@ -1,0 +1,491 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		B1000001001 /* TakeMeGuyiOSApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000001001 /* TakeMeGuyiOSApp.swift */; };
+		B1000002001 /* RemoteDevice.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000002001 /* RemoteDevice.swift */; };
+		B1000002002 /* ConnectionState.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000002002 /* ConnectionState.swift */; };
+		B1000002003 /* TouchEvent.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000002003 /* TouchEvent.swift */; };
+		B1000003001 /* DiscoveryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000003001 /* DiscoveryService.swift */; };
+		B1000003002 /* StreamingService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000003002 /* StreamingService.swift */; };
+		B1000003003 /* InputService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000003003 /* InputService.swift */; };
+		B1000003004 /* NetworkService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000003004 /* NetworkService.swift */; };
+		B1000003005 /* FileTransferService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000003005 /* FileTransferService.swift */; };
+		B1000003006 /* AuthService.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000003006 /* AuthService.swift */; };
+		B1000004001 /* RemoteDisplayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000004001 /* RemoteDisplayView.swift */; };
+		B1000004002 /* VirtualKeyboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000004002 /* VirtualKeyboard.swift */; };
+		B1000004003 /* TouchpadView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000004003 /* TouchpadView.swift */; };
+		B1000005001 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000005001 /* HomeView.swift */; };
+		B1000005002 /* RemoteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000005002 /* RemoteView.swift */; };
+		B1000005003 /* ConnectionView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000005003 /* ConnectionView.swift */; };
+		B1000005004 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000005004 /* SettingsView.swift */; };
+		B1000005005 /* FileTransferView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000005005 /* FileTransferView.swift */; };
+		B1000006001 /* MessageTypes.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000006001 /* MessageTypes.swift */; };
+		B1000006002 /* InputEvents.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000006002 /* InputEvents.swift */; };
+		B1000006003 /* FileTransferProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2000006003 /* FileTransferProtocol.swift */; };
+		B1000007001 /* AVFoundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B2000007001 /* AVFoundation.framework */; };
+		B1000007002 /* VideoToolbox.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B2000007002 /* VideoToolbox.framework */; };
+		B1000007003 /* CoreMedia.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B2000007003 /* CoreMedia.framework */; };
+		B1000007004 /* Metal.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B2000007004 /* Metal.framework */; };
+		B1000007005 /* MetalKit.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B2000007005 /* MetalKit.framework */; };
+		B1000007006 /* Security.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B2000007006 /* Security.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		B2000001001 /* TakeMeGuyiOSApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TakeMeGuyiOSApp.swift; sourceTree = "<group>"; };
+		B2000002001 /* RemoteDevice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteDevice.swift; sourceTree = "<group>"; };
+		B2000002002 /* ConnectionState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionState.swift; sourceTree = "<group>"; };
+		B2000002003 /* TouchEvent.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TouchEvent.swift; sourceTree = "<group>"; };
+		B2000003001 /* DiscoveryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscoveryService.swift; sourceTree = "<group>"; };
+		B2000003002 /* StreamingService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StreamingService.swift; sourceTree = "<group>"; };
+		B2000003003 /* InputService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputService.swift; sourceTree = "<group>"; };
+		B2000003004 /* NetworkService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NetworkService.swift; sourceTree = "<group>"; };
+		B2000003005 /* FileTransferService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileTransferService.swift; sourceTree = "<group>"; };
+		B2000003006 /* AuthService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AuthService.swift; sourceTree = "<group>"; };
+		B2000004001 /* RemoteDisplayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteDisplayView.swift; sourceTree = "<group>"; };
+		B2000004002 /* VirtualKeyboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VirtualKeyboard.swift; sourceTree = "<group>"; };
+		B2000004003 /* TouchpadView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TouchpadView.swift; sourceTree = "<group>"; };
+		B2000005001 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		B2000005002 /* RemoteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RemoteView.swift; sourceTree = "<group>"; };
+		B2000005003 /* ConnectionView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectionView.swift; sourceTree = "<group>"; };
+		B2000005004 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		B2000005005 /* FileTransferView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileTransferView.swift; sourceTree = "<group>"; };
+		B2000006001 /* MessageTypes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MessageTypes.swift; sourceTree = "<group>"; };
+		B2000006002 /* InputEvents.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InputEvents.swift; sourceTree = "<group>"; };
+		B2000006003 /* FileTransferProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FileTransferProtocol.swift; sourceTree = "<group>"; };
+		B2000007001 /* AVFoundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = AVFoundation.framework; path = System/Library/Frameworks/AVFoundation.framework; sourceTree = SDKROOT; };
+		B2000007002 /* VideoToolbox.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = VideoToolbox.framework; path = System/Library/Frameworks/VideoToolbox.framework; sourceTree = SDKROOT; };
+		B2000007003 /* CoreMedia.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = CoreMedia.framework; path = System/Library/Frameworks/CoreMedia.framework; sourceTree = SDKROOT; };
+		B2000007004 /* Metal.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Metal.framework; path = System/Library/Frameworks/Metal.framework; sourceTree = SDKROOT; };
+		B2000007005 /* MetalKit.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = MetalKit.framework; path = System/Library/Frameworks/MetalKit.framework; sourceTree = SDKROOT; };
+		B2000007006 /* Security.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Security.framework; path = System/Library/Frameworks/Security.framework; sourceTree = SDKROOT; };
+		B2000008001 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		B3000000001 /* TakeMeGuyiOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = TakeMeGuyiOS.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B4000001001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1000007001 /* AVFoundation.framework in Frameworks */,
+				B1000007002 /* VideoToolbox.framework in Frameworks */,
+				B1000007003 /* CoreMedia.framework in Frameworks */,
+				B1000007004 /* Metal.framework in Frameworks */,
+				B1000007005 /* MetalKit.framework in Frameworks */,
+				B1000007006 /* Security.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		B5000000001 = {
+			isa = PBXGroup;
+			children = (
+				B5000001001 /* TakeMeGuyiOS */,
+				B5000002001 /* Shared */,
+				B5000003001 /* Frameworks */,
+				B5000004001 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B5000001001 /* TakeMeGuyiOS */ = {
+			isa = PBXGroup;
+			children = (
+				B2000001001 /* TakeMeGuyiOSApp.swift */,
+				B5000001002 /* Models */,
+				B5000001003 /* Services */,
+				B5000001004 /* Components */,
+				B5000001005 /* Views */,
+				B2000008001 /* Info.plist */,
+			);
+			path = TakeMeGuyiOS;
+			sourceTree = "<group>";
+		};
+		B5000001002 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				B2000002001 /* RemoteDevice.swift */,
+				B2000002002 /* ConnectionState.swift */,
+				B2000002003 /* TouchEvent.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		B5000001003 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				B2000003001 /* DiscoveryService.swift */,
+				B2000003002 /* StreamingService.swift */,
+				B2000003003 /* InputService.swift */,
+				B2000003004 /* NetworkService.swift */,
+				B2000003005 /* FileTransferService.swift */,
+				B2000003006 /* AuthService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		B5000001004 /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				B2000004001 /* RemoteDisplayView.swift */,
+				B2000004002 /* VirtualKeyboard.swift */,
+				B2000004003 /* TouchpadView.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		B5000001005 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				B2000005001 /* HomeView.swift */,
+				B2000005002 /* RemoteView.swift */,
+				B2000005003 /* ConnectionView.swift */,
+				B2000005004 /* SettingsView.swift */,
+				B2000005005 /* FileTransferView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		B5000002001 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				B5000002002 /* Protocol */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		B5000002002 /* Protocol */ = {
+			isa = PBXGroup;
+			children = (
+				B2000006001 /* MessageTypes.swift */,
+				B2000006002 /* InputEvents.swift */,
+				B2000006003 /* FileTransferProtocol.swift */,
+			);
+			path = Protocol;
+			sourceTree = "<group>";
+		};
+		B5000003001 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				B2000007001 /* AVFoundation.framework */,
+				B2000007002 /* VideoToolbox.framework */,
+				B2000007003 /* CoreMedia.framework */,
+				B2000007004 /* Metal.framework */,
+				B2000007005 /* MetalKit.framework */,
+				B2000007006 /* Security.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		B5000004001 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				B3000000001 /* TakeMeGuyiOS.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		B6000000001 /* TakeMeGuyiOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B8000000001 /* Build configuration list for PBXNativeTarget "TakeMeGuyiOS" */;
+			buildPhases = (
+				B7000001001 /* Sources */,
+				B4000001001 /* Frameworks */,
+				B7000002001 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = TakeMeGuyiOS;
+			productName = TakeMeGuyiOS;
+			productReference = B3000000001 /* TakeMeGuyiOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B9000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					B6000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = B8000001001 /* Build configuration list for PBXProject "TakeMeGuyiOS" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = B5000000001;
+			productRefGroup = B5000004001 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				B6000000001 /* TakeMeGuyiOS */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B7000002001 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B7000001001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B1000001001 /* TakeMeGuyiOSApp.swift in Sources */,
+				B1000002001 /* RemoteDevice.swift in Sources */,
+				B1000002002 /* ConnectionState.swift in Sources */,
+				B1000002003 /* TouchEvent.swift in Sources */,
+				B1000003001 /* DiscoveryService.swift in Sources */,
+				B1000003002 /* StreamingService.swift in Sources */,
+				B1000003003 /* InputService.swift in Sources */,
+				B1000003004 /* NetworkService.swift in Sources */,
+				B1000003005 /* FileTransferService.swift in Sources */,
+				B1000003006 /* AuthService.swift in Sources */,
+				B1000004001 /* RemoteDisplayView.swift in Sources */,
+				B1000004002 /* VirtualKeyboard.swift in Sources */,
+				B1000004003 /* TouchpadView.swift in Sources */,
+				B1000005001 /* HomeView.swift in Sources */,
+				B1000005002 /* RemoteView.swift in Sources */,
+				B1000005003 /* ConnectionView.swift in Sources */,
+				B1000005004 /* SettingsView.swift in Sources */,
+				B1000005005 /* FileTransferView.swift in Sources */,
+				B1000006001 /* MessageTypes.swift in Sources */,
+				B1000006002 /* InputEvents.swift in Sources */,
+				B1000006003 /* FileTransferProtocol.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		C1000001001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C1000001002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C1000002001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = EGEKM598TG;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TakeMeGuyiOS/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.takemeguy.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "XC Wildcard";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C1000002002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = EGEKM598TG;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = TakeMeGuyiOS/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.takemeguy.ios;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		B8000000001 /* Build configuration list for PBXNativeTarget "TakeMeGuyiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C1000002001 /* Debug */,
+				C1000002002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B8000001001 /* Build configuration list for PBXProject "TakeMeGuyiOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C1000001001 /* Debug */,
+				C1000001002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B9000000001 /* Project object */;
+}
